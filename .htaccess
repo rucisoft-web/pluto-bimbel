@@ -1,0 +1,9 @@
+# Cadangan bila document root tidak bisa diarahkan ke folder public/.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(\.env|\.git|storage|vendor|database|app|bootstrap|config|routes|resources|tests)(/|$) - [F,L]
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
