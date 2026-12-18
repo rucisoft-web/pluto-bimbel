@@ -1,5 +1,7 @@
 # Pluto Bimbel v1.2
 
+> **Instalasi dari GitHub lewat Terminal cPanel:** lihat [INSTALASI-DARI-GITHUB.md](INSTALASI-DARI-GITHUB.md).
+
 **PLUTO** = **P**erangkat **LU**nak **T**utorial **O**nline
 
 Pluto Bimbel adalah aplikasi bimbingan belajar untuk guru les, siswa SD–SMA, dan orang tua:
